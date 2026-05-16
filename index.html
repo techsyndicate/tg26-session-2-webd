@@ -22,11 +22,11 @@
 
   window.onload = () => {
     const userName = prompt("Hi there! What is your name?");
-    userNameField.innerText = userName ? userName : "User";
+    userNameField.innerText = userName;
   };
 
   button.addEventListener("click", () => {
-    let previousCounts = Number(counter.innerText);
-    counter.innerText = previousCounts += 1;
+    let previousCounts = Number(counter.innerText); // 0, 1, 2
+    counter.innerText = previousCounts += 1; // 1, 2, 3
   });
 </script>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn JS</title>
+  </head>
+  <body>
+    <!-- <h1>Hello JavaScript</h1> -->
+    <h1>Hello <span id="user-name">User</span></h1>
+  </body>
+</html>
+
+<script>
+  // console.log("Hello There! This is Bhavit Grover!");
+  // Defining a variable - 3 types
+  // 1) var
+  // var name = "Shyamak";
+  // var name2 = "Bhavit";
+
+  // string concatenation
+  // console.log(name + " greets hello to " + name2);
+
+  // 2) let
+  // let name1 = "Jai";
+  // let name2 = "Ishit";
+
+  // name1 = "Bhavit";
+
+  // console.log(name1 + " greets hello to " + name2);
+
+  // 3) const --> cannot alter its value
+
+  // const name1 = "Jai";
+  // const name2 = "Ishit";
+
+  // name1 = "Bhavit"; --> this will throw an error (Assignment to a constant variable)
+
+  // console.log(name1 + " greets hello to " + name2);
+
+  const userNameField = document.getElementById("user-name");
+  // console.log(userName);
+  const userName = prompt("Enter your name: ");
+
+  userNameField.innerText = userName;
+</script>
